@@ -356,14 +356,3 @@ This project demonstrates understanding of:
 
 ---
 
-# Future Improvements
-
-Possible enhancements:
-
-- Database integration (MySQL/PostgreSQL)
-- REST API using Spring Boot
-- GUI interface
-- Authentication system
-- Notification system
-
----
